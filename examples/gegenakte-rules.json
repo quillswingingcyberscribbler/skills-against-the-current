@@ -1,0 +1,11 @@
+{
+  "production_branches": ["production", "main"],
+  "required_directories": ["auth", "authentication", "payment", "payments", "migrations", "db/migrate", "billing"],
+  "advisory_directories": ["adr", "adrs", "rfc", "rfcs", "strategy", "strategie"],
+  "line_threshold": 200,
+  "line_count_exclusions": [
+    "package-lock.json", "npm-shrinkwrap.json", "pnpm-lock.yaml", "yarn.lock",
+    "bun.lock", "bun.lockb", "Cargo.lock", "Gemfile.lock", "composer.lock",
+    "Pipfile.lock", "poetry.lock", "uv.lock", "pdm.lock", "go.sum", "generated/*.json"
+  ]
+}

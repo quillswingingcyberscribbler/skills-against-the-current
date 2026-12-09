@@ -1,0 +1,30 @@
+Skills Against the Current
+Copyright (c) 2026 Matthias Muhlert
+
+MIT License (SPDX: MIT)
+-----------------------
+The MIT License applies to the project's Python source, tests, executable
+examples, repository configuration, workflow files and skill configuration.
+It also applies to original code and shell command examples embedded in the
+written material. The complete copyright and permission notice is in
+LICENSES/MIT.txt. Include that notice when redistributing copies or
+substantial portions of the software, including a standalone script.
+
+Creative Commons Attribution 4.0 International (SPDX: CC-BY-4.0)
+---------------------------------------------------------------
+CC BY 4.0 covers both original skill icons under .agents/skills/*/assets/
+and the project's original written material, including
+the README, German concept, English assessment and pilot guide, Markdown
+skill instructions and references, and the fictional RFC and accompanying
+review in examples/saturday-cover/review.json. This includes the example
+questions and answers. The full license is in LICENSES/CC-BY-4.0.txt.
+The license URL is https://creativecommons.org/licenses/by/4.0/.
+
+For attribution, credit Matthias Muhlert and Skills Against the Current,
+link to the source you used where reasonably practicable, link to the
+license, and indicate any changes you made.
+
+Third-party material
+--------------------
+Third-party works and software referenced by the project retain their own
+terms.

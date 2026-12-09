@@ -1,0 +1,34 @@
+{
+  "artifact": "Fictional RFC 14 · Saturday service cover",
+  "review": {
+    "reviewer": "Example independent reader",
+    "input": "artifact-only",
+    "anchor": "A call counts as answered when the switchboard picks up.",
+    "failure_or_boundary": "An urgent call is acknowledged but never reaches dispatch.",
+    "would_change_if": "For each urgent rehearsal call, the ticket and an accepted dispatch can be traced."
+  },
+  "disposition": {
+    "kind": "accepted-residual",
+    "owner": "Example service owner",
+    "basis": "For one trial shift, the desk will manually reconcile urgent calls with dispatch acknowledgements every 15 minutes."
+  },
+  "witness": {
+    "changed_condition": "An urgent caller rings back while the acknowledgement dashboard remains green.",
+    "question": "What would you check to establish what happened to their first call, and what would you do first based on what you found?",
+    "respondent": "Example incoming duty manager",
+    "answer": "Find the call ID, match the ticket and check who accepted dispatch. If there is no accepted dispatch, call the duty supervisor with the live incident details.",
+    "assessor": "Example shift lead",
+    "judgment": "pass",
+    "basis": "Identified the missing link and an immediate action if the handoff failed."
+  },
+  "shadow": {
+    "alternative": "Dedicated Saturday desk",
+    "condition": "A signed service schedule guarantees holiday Saturday cover below EUR 600 per month.",
+    "source": "Signed service schedule",
+    "owner": "Example service owner",
+    "hours": 12,
+    "estimate_basis": "One shift for rota transfer and half a shift for induction.",
+    "expires": "2027-06-08",
+    "cadence": "Monthly"
+  }
+}
