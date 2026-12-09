@@ -1,0 +1,9 @@
+interface:
+  display_name: Gegenakte
+  short_description: Test whether a decision can survive a human handover
+  default_prompt: Use $gegenakte to open a counterfile for this decision and give
+    me the first handover question.
+  icon_small: ./assets/icon.svg
+  icon_large: ./assets/icon.svg
+policy:
+  allow_implicit_invocation: true

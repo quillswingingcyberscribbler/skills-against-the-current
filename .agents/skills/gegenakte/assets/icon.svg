@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="case-title">
+  <title id="case-title">Gegenakte</title>
+  <rect width="64" height="64" rx="13" fill="#00464a"/>
+  <rect x="22" y="15" width="32" height="23" rx="3" fill="#ffc437"/>
+  <path d="M9 26V16Q9 12 13 12H24Q26 12 27 14L31 21H52Q57 21 56 26L53 48Q52 52 48 52H15Q11 52 10 48L7 29Q6 26 9 26Z" fill="#fff7e6"/>
+  <path d="M26 32C26 24 40 24 40 32C40 37 33 36 33 40" fill="none" stroke="#00464a" stroke-width="5"/>
+  <circle cx="33" cy="46" r="2.7" fill="#00464a"/>
+</svg>

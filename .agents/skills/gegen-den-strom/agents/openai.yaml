@@ -1,0 +1,9 @@
+interface:
+  display_name: Gegen den Strom
+  short_description: Keep your voice, test a hunch, or revisit a decision
+  default_prompt: Use $gegen-den-strom for a blind reading of my draft. I will keep
+    my intended message to myself.
+  icon_small: ./assets/icon.svg
+  icon_large: ./assets/icon.svg
+policy:
+  allow_implicit_invocation: true

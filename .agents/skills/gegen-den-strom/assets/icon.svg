@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="fish-title">
+  <title id="fish-title">Gegen den Strom</title>
+  <rect width="64" height="64" rx="13" fill="#00464a"/>
+  <g fill="none" stroke="#ffc437" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M5 23C11 26 15 18 22 21"/>
+    <path d="M5 33C10 36 13 30 18 32M14 28L18 32L14 36"/>
+    <path d="M5 43C11 46 15 38 22 42"/>
+  </g>
+  <g transform="translate(18 -1)">
+    <path d="M4 32Q10 24 18 24Q22 19 29 19L27 25Q31 27 33 30Q38 24 42 23Q35 33 41 43Q36 42 33 37Q28 42 24 42L26 46Q20 46 17 42Q9 42 4 37L8 34Z" fill="#fff7e6"/>
+    <circle cx="12" cy="31" r="1.85" fill="#00464a"/>
+  </g>
+</svg>
